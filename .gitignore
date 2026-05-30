@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Audio / test artifacts
+*.wav
+*.aiff
+*.aif
+
+# Transcription outputs
+out_single.txt
+sample_30min.txt
+
+# Whisper model checkpoints (downloaded at runtime to ~/.cache/whisper)
+*.pt
+
+# macOS
+.DS_Store
